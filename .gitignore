@@ -1,0 +1,11 @@
+# Kompilyatsiya natijalari
+minifs
+minifs.exe
+test_vfs
+test_vfs.exe
+*.o
+*.out
+
+# Virtual disk fayllari va vaqtinchalik test fayllari
+*.img
+test_host_*.bin
